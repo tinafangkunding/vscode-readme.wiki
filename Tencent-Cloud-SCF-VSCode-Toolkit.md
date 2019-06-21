@@ -27,6 +27,7 @@ Tencent Cloud SCF VSCode Toolkit可以在Windows，Linux和MacOS中安装。在�
 
 1. 打开VS Code IDE
 2. 在IDE左侧栏选择扩展选项，打开VS Code插件市场
+
 ![Alt text](https://main.qcloudimg.com/raw/a7e6bf1febac343694ed571bffcda587.png)
 
 3. 在插件市场中搜索"Tencent Serverless 插件"，查看详情并点击【安装】
